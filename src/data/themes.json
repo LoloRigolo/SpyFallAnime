@@ -1,0 +1,1110 @@
+{
+  "themes": [
+    {
+      "id": "admiraux-marine",
+      "anime": "One Piece",
+      "description": "Deux amiraux de la Marine, même rang, philosophies opposées sur la justice",
+      "principal": {
+        "nom": "Akainu",
+        "info": "Je suis le chef suprême d'une grande organisation militaire maritime. Je crois en une justice absolue et sans compromis : les coupables doivent être éliminés quoi qu'il arrive, même s'ils sont innocents en partie. Mon pouvoir vient d'un fruit du démon lié à une matière en fusion."
+      },
+      "infiltre": {
+        "nom": "Kuzan",
+        "info": "Je suis un haut gradé d'une grande organisation militaire maritime. Je préfère une justice douce qui laisse vivre les gens quand c'est possible. J'ai fini par quitter l'organisation car mes valeurs divergeaient trop. Mon pouvoir vient d'un fruit du démon lié au froid extrême."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "freres-asl",
+      "anime": "One Piece",
+      "description": "Deux frères jurés de Luffy, tous deux des personnages charismatiques liés à la révolution ou à la piraterie",
+      "principal": {
+        "nom": "Sabo",
+        "info": "Je suis le deuxième commandant d'une grande organisation révolutionnaire. J'ai perdu la mémoire pendant des années avant de retrouver mes frères d'adoption. Je manie une pipe de combat et contrôle les flammes grâce à un fruit du démon hérité d'un ami."
+      },
+      "infiltre": {
+        "nom": "Ace",
+        "info": "Je suis le commandant d'une flotte de pirates réputée. Je suis le fils illégitime d'une légende, ce qui a longtemps pesé sur moi. Je peux transformer mon corps en feu grâce à mon fruit du démon. Je suis le frère aîné adoptif du futur roi des pirates."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "shichibukai-crime",
+      "anime": "One Piece",
+      "description": "Deux anciens Shichibukai qui dirigeaient en secret de vastes organisations criminelles",
+      "principal": {
+        "nom": "Crocodile",
+        "info": "Je suis un criminel puissant qui se cachait derrière une façade respectable pour prendre le contrôle d'un pays. Mon fruit du démon me permet de manipuler et de devenir le sable. Je possède un crochet à la place d'une main."
+      },
+      "infiltre": {
+        "nom": "Doflamingo",
+        "info": "Je suis un noble du monde et un parrain du crime qui contrôlait tout un pays depuis l'ombre. Mon fruit du démon me permet de manipuler des fils comme une marionnettiste. Je porte toujours des lunettes roses et un manteau de plumes."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "freres-uchiha",
+      "anime": "Naruto",
+      "description": "Deux frères du clan Uchiha, tous deux porteurs du Sharingan, que tout oppose",
+      "principal": {
+        "nom": "Sasuke",
+        "info": "Je suis le dernier survivant de mon clan décimé et je vis pour venger ma famille. Je possède un œil spécial qui copie les techniques ennemies. Après des années de haine, j'ai fini par trouver un autre sens à ma vie en protégeant mon village."
+      },
+      "infiltre": {
+        "nom": "Itachi",
+        "info": "Je suis celui qui a anéanti mon propre clan par ordre de mon village, pour protéger la paix. J'ai laissé mon frère me haïr et me combattre pendant des années, portant seul le poids de mon secret. Je possède l'œil le plus évolué de mon clan."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "pere-fils-uzumaki",
+      "anime": "Naruto",
+      "description": "Père et fils ninja, tous deux blonds aux techniques de chakra légendaires",
+      "principal": {
+        "nom": "Naruto",
+        "info": "Je suis un ninja qui rêvait d'être reconnu par son village et de devenir son chef. Rejeté dans mon enfance, j'ai tout surmonté grâce à ma persévérance. Je suis porteur d'un démon puissant et j'utilise des clones comme technique de base."
+      },
+      "infiltre": {
+        "nom": "Minato",
+        "info": "Je suis le ninja le plus rapide de mon époque, surnommé l'Éclair Jaune. J'ai scellé un démon dans mon propre fils nouveau-né pour sauver mon village, au prix de ma vie. Je suis le chef le plus célèbre de mon village."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "anciens-amis-team",
+      "anime": "Naruto",
+      "description": "Deux anciens coéquipiers de la même équipe, tous deux associés à un œil de Sharingan partagé",
+      "principal": {
+        "nom": "Kakashi",
+        "info": "Je suis un ninja d'élite qui porte toujours un masque sur le visage. J'ai copié plus de mille techniques grâce à un œil spécial qui ne m'appartient pas vraiment. Je suis le sensei de la prochaine génération de héros."
+      },
+      "infiltre": {
+        "nom": "Obito",
+        "info": "Je suis un ninja que tout le monde croyait mort depuis longtemps. Je me cache derrière un masque et manipule les événements depuis l'ombre pour réaliser un idéal de paix illusoire. La moitié de mon corps a été remplacée après un accident."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "demi-freres-titans",
+      "anime": "Attack on Titan",
+      "description": "Deux demi-frères, tous deux porteurs d'un Titan et liés au destin de l'humanité",
+      "principal": {
+        "nom": "Eren",
+        "info": "Je suis un soldat d'élite qui a découvert des pouvoirs cachés en moi suite à une injection. Je voulais libérer l'humanité de ses murs et de ses ennemis, mais mes méthodes sont devenues de plus en plus radicales au fil du temps."
+      },
+      "infiltre": {
+        "nom": "Zeke",
+        "info": "Je suis un guerrier de haut rang qui possède des capacités spéciales liées aux titans. Je suis né du mauvais côté mais j'ai fini par retourner ma veste pour un plan secret. Mon cri peut transformer les gens en titans."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "ackerman",
+      "anime": "Attack on Titan",
+      "description": "Oncle et neveu d'un clan au potentiel de combat surhumain, les deux plus puissants de leur lignée",
+      "principal": {
+        "nom": "Levi",
+        "info": "Je suis considéré comme le soldat le plus puissant de l'humanité. Je viens des bas-fonds d'une grande ville et j'ai été recruté directement par un commandant. Je suis obsédé par la propreté et je parle peu."
+      },
+      "infiltre": {
+        "nom": "Kenny",
+        "info": "Je suis un tueur légendaire surnommé l'Éventreur, ancien chef des forces spéciales du roi. J'ai élevé mon neveu dans les bas-fonds avant de l'abandonner. Je cherchais à obtenir le pouvoir ultime juste avant ma mort."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "saiyans-rivaux",
+      "anime": "Dragon Ball Z",
+      "description": "Deux guerriers Saiyans, les plus puissants de l'univers, éternels rivaux",
+      "principal": {
+        "nom": "Goku",
+        "info": "Je suis un guerrier extraterrestre élevé sur Terre comme un humain ordinaire. J'adore les combats et les adversaires forts. J'ai protégé ma planète d'adoption de nombreuses menaces galactiques et je suis capable de me transformer pour décupler ma puissance."
+      },
+      "infiltre": {
+        "nom": "Vegeta",
+        "info": "Je suis le prince d'une race de guerriers quasi-éteinte. J'ai d'abord été un ennemi avant de devenir un allié. Mon orgueil et ma rivalité avec un autre membre de ma race me poussent à toujours me surpasser. Je me transforme aussi pour multiplier ma puissance."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "fils-goku",
+      "anime": "Dragon Ball Z",
+      "description": "Deux fils du même héros, tous deux mi-humains mi-Saiyans avec un potentiel caché immense",
+      "principal": {
+        "nom": "Gohan",
+        "info": "Je suis le fils aîné du héros et j'ai été reconnu comme le plus fort du monde à un moment. Je préfère les études au combat mais j'ai un potentiel énorme qui se révèle dans les moments critiques. J'ai un jeune frère et un maître Namekien."
+      },
+      "infiltre": {
+        "nom": "Goten",
+        "info": "Je suis le fils cadet du héros et je ressemble énormément à mon père quand il était enfant. Je suis capable de me transformer à un âge très jeune, ce qui est exceptionnel. Je suis le meilleur ami du fils du prince de ma race."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "maitres-feu-demon-slayer",
+      "anime": "Demon Slayer",
+      "description": "Deux maîtres du feu liés par une technique légendaire de respiration",
+      "principal": {
+        "nom": "Rengoku",
+        "info": "Je suis un Pilier de la Flamme, l'un des plus puissants chasseurs de démons de mon époque. Je suis toujours enthousiaste et je crie que quelque chose est délicieux. Je suis mort en défendant des innocents contre un démon du cercle supérieur."
+      },
+      "infiltre": {
+        "nom": "Yoriichi",
+        "info": "Je suis le plus grand chasseur de démons de l'histoire, considéré comme une anomalie de la nature. J'ai créé les techniques de respiration originelles dont toutes les autres sont dérivées. J'ai failli tuer le roi des démons et je suis mort de vieillesse au combat."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "porteurs-ofa",
+      "anime": "My Hero Academia",
+      "description": "Deux porteurs d'un même pouvoir légendaire transmis de génération en génération",
+      "principal": {
+        "nom": "Deku",
+        "info": "Je suis un jeune héros né sans pouvoir qui a reçu la capacité du plus grand héros du monde. J'ai longtemps eu du mal à maîtriser ce pouvoir immense sans me blesser. Je note tout sur des cahiers et j'analyse chaque héros avec passion."
+      },
+      "infiltre": {
+        "nom": "All Might",
+        "info": "Je suis le symbole de la paix, le héros numéro un pendant des décennies. J'ai hérité d'un pouvoir accumulé sur plusieurs générations et j'ai fini par le transmettre à mon successeur. Je cache ma véritable forme affaiblie sous une apparence imposante."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "feu-pere-fils",
+      "anime": "My Hero Academia",
+      "description": "Père et fils dont les pouvoirs de feu se ressemblent mais que tout oppose en tant que personnes",
+      "principal": {
+        "nom": "Endeavor",
+        "info": "Je suis le héros numéro deux pendant longtemps, obsédé par l'idée de surpasser le premier. J'ai tout sacrifié, y compris ma famille, pour atteindre ce sommet. Je contrôle des flammes particulièrement intenses."
+      },
+      "infiltre": {
+        "nom": "Dabi",
+        "info": "Je suis un vilain qui utilise des flammes bleutées extrêmement destructrices, au point de brûler mon propre corps. Mon identité réelle cache un lourd secret familial lié au monde des héros. Je rejoins une organisation pour faire tomber un système que je déteste."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "freres-elric",
+      "anime": "Fullmetal Alchemist",
+      "description": "Deux frères alchimistes qui ont tout perdu lors d'une transmutation interdite et cherchent à récupérer leurs corps",
+      "principal": {
+        "nom": "Edward",
+        "info": "Je suis un alchimiste prodige, le plus jeune jamais certifié par l'État. J'ai perdu mon bras et ma jambe lors d'une expérience qui a mal tourné. Je suis très susceptible sur ma petite taille. Je transmute sans cercle alchimique."
+      },
+      "infiltre": {
+        "nom": "Alphonse",
+        "info": "Je suis le frère cadet d'un alchimiste célèbre. Suite à une expérience interdite, mon âme a été séparée de mon corps et emprisonnée dans une armure de métal. Je cherche à retrouver mon corps original tout en restant optimiste."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "meilleurs-amis-hxh",
+      "anime": "Hunter x Hunter",
+      "description": "Deux meilleurs amis exceptionnellement doués qui ont passé le même examen de chasseur",
+      "principal": {
+        "nom": "Gon",
+        "info": "Je suis un garçon naïf mais à l'intuition extraordinaire, élevé sur une île isolée. Je veux devenir chasseur pour retrouver mon père que je n'ai jamais connu. Quand mes proches sont menacés, je suis capable de décupler ma puissance au prix de ma vie."
+      },
+      "infiltre": {
+        "nom": "Killua",
+        "info": "Je viens d'une famille d'assassins réputée et j'ai subi un entraînement brutal depuis l'enfance. J'ai fui cette vie pour passer un examen difficile et me faire des amis. Je manipule l'électricité grâce à mes capacités de combat spéciales."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "harry-ron",
+      "anime": "Harry Potter",
+      "description": "Deux meilleurs amis à Poudlard, tous deux de la maison courageuse aux couleurs rouge et or",
+      "principal": {
+        "nom": "Harry",
+        "info": "Je suis un jeune sorcier qui a découvert son identité magique à l'âge de onze ans. Je suis célèbre sans l'avoir voulu, lié par une prophétie à l'ennemi le plus redouté du monde. J'ai une cicatrice en forme d'éclair sur le front."
+      },
+      "infiltre": {
+        "nom": "Ron",
+        "info": "Je suis issu d'une grande famille de sorciers aux cheveux roux. Je grandis dans l'ombre d'une légende vivante qui est mon meilleur ami. Je joue aux échecs magiques comme un génie. Ma famille est modeste mais son amour est immense."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "jedi-pere-fils",
+      "anime": "Star Wars",
+      "description": "Père et fils Jedi, tous deux destinés à équilibrer la Force, que le Côté Obscur a touchés",
+      "principal": {
+        "nom": "Luke",
+        "info": "Je suis un jeune fermier devenu le dernier espoir de l'Alliance contre un empire galactique. J'ai découvert mes pouvoirs sur le tard et ai été formé par les deux derniers maîtres de mon ordre. J'ai finalement converti mon père plutôt que de le combattre."
+      },
+      "infiltre": {
+        "nom": "Anakin",
+        "info": "Je suis l'élu d'une prophétie censée équilibrer la Force. J'ai été recruté comme enfant pour rejoindre un ordre de gardiens de la paix. La peur de perdre ceux que j'aimais m'a conduit vers les ténèbres. Je suis le père du dernier espoir de la galaxie."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "kirito-asuna",
+      "anime": "Sword Art Online",
+      "description": "Deux joueurs d'élite piégés dans le même jeu de réalité virtuelle mortel, devenus inséparables",
+      "principal": {
+        "nom": "Kirito",
+        "info": "Je suis un joueur solitaire expert, ancien bêta-testeur, qui préfère jouer seul plutôt qu'en groupe. Je manie deux épées à la fois grâce à une compétence unique. Je me retrouve toujours au cœur des crises dans les mondes virtuels."
+      },
+      "infiltre": {
+        "nom": "Asuna",
+        "info": "Je suis la sous-commandante d'une guilde d'élite et l'une des joueuses les plus fortes du jeu. On me surnomme l'Éclair pour ma vitesse au combat. Je suis d'abord froide et distante avant de m'ouvrir à ceux en qui j'ai confiance."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "tanjiro-nezuko",
+      "anime": "Demon Slayer",
+      "description": "Frère et sœur liés par un destin tragique, l'un chasseur de démons, l'autre démon qui garde son humanité",
+      "principal": {
+        "nom": "Tanjiro",
+        "info": "Je suis un chasseur de démons dont la famille a été massacrée. Je cherche un remède pour transformer ma sœur redevenue démon en humaine. Je suis connu pour ma gentillesse et mon empathie, même envers les démons que je combats."
+      },
+      "infiltre": {
+        "nom": "Nezuko",
+        "info": "Je suis une jeune fille transformée en démon mais qui a gardé son humanité et son amour pour sa famille. Contrairement aux autres démons, je ne me nourris pas d'humains. Je porte un bâillon en bambou et combats aux côtés de mon frère."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "sasuke-naruto",
+      "anime": "Naruto",
+      "description": "Deux ninja rivaux depuis l'enfance, les deux plus forts de leur génération, l'un soleil et l'autre lune",
+      "principal": {
+        "nom": "Naruto (adulte)",
+        "info": "Je suis devenu le chef de mon village après des années de lutte pour être reconnu. Je suis porteur d'une immense énergie vitale liée à une créature ancienne. J'ai convaincu mes ennemis les plus acharnés par mes paroles autant que par mes poings."
+      },
+      "infiltre": {
+        "nom": "Sasuke (adulte)",
+        "info": "Je suis le ninja des ombres qui protège le monde sans chercher gloire ni reconnaissance. J'ai longtemps été un ennemi avant de redevenir un allié. J'ai perdu un bras dans ma dernière grande bataille et je voyage seul en expiation de mes crimes passés."
+      },
+      "ton": "serieux"
+    },
+    {
+      "id": "fruit-sable-fumee",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Deux fruits Logia secs et volatils, utilisés par un pirate et un marine",
+      "principal": {
+        "nom": "Sable",
+        "info": "Je suis une matière sèche et granuleuse. Un fruit du démon permet de devenir moi, et celui qui me contrôle peut assécher tout ce qu'il touche. L'eau est mon pire ennemi. On me trouve en masse dans un royaume désertique."
+      },
+      "infiltre": {
+        "nom": "Fumée",
+        "info": "Je suis une matière grise et volatile. Un fruit du démon permet de devenir moi, et mon utilisateur est un marine qui a toujours deux cigares à la bouche. Je peux entourer et capturer mes adversaires."
+      }
+    },
+    {
+      "id": "fruit-feu-magma",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux fruits Logia brûlants, l'un a tué le porteur de l'autre",
+      "principal": {
+        "nom": "Feu (Mera Mera)",
+        "info": "Je suis un fruit du démon qui transforme son utilisateur en flammes. Mon premier porteur connu est mort à la guerre, et j'ai été récupéré par son frère d'adoption lors d'un tournoi."
+      },
+      "infiltre": {
+        "nom": "Magma (Magu Magu)",
+        "info": "Je suis un fruit du démon qui transforme son utilisateur en roche en fusion. Je suis plus chaud que n'importe quelle flamme et mon porteur est un amiral impitoyable."
+      }
+    },
+    {
+      "id": "fruit-caoutchouc-decoupe",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Deux fruits Paramecia aux corps élastiques ou démontables, portés par des capitaines au chapeau ou au nez rouge",
+      "principal": {
+        "nom": "Gomu Gomu no Mi",
+        "info": "Je suis un fruit du démon qui rend le corps élastique comme du caoutchouc. Les coups de poing et les balles rebondissent sur mon porteur. Mon vrai nom aurait été caché par le Gouvernement mondial."
+      },
+      "infiltre": {
+        "nom": "Bara Bara no Mi",
+        "info": "Je suis un fruit du démon qui permet de découper son corps en morceaux et de les faire voler. Les sabres ne me font rien. Mon porteur est un clown qui a fini par devenir Empereur par accident."
+      }
+    },
+    {
+      "id": "fruit-glace-lumiere",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux fruits Logia d'amiraux, l'un froid, l'autre ultra-rapide",
+      "principal": {
+        "nom": "Glace (Hie Hie)",
+        "info": "Je suis un fruit du démon qui permet de tout geler, même la mer. Mon porteur a figé un océan entier pendant une grande guerre et adore faire la sieste."
+      },
+      "infiltre": {
+        "nom": "Lumière (Pika Pika)",
+        "info": "Je suis un fruit du démon qui permet de se déplacer à la vitesse de la lumière et de tirer des lasers. Mon porteur est un amiral nonchalant qui parle très lentement."
+      }
+    },
+    {
+      "id": "zoro-sanji",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Deux membres de l'équipage au chapeau de paille qui se disputent sans arrêt",
+      "principal": {
+        "nom": "Zoro",
+        "info": "Je suis un épéiste qui se bat avec trois sabres, dont un dans la bouche. Je me perds tout le temps, même en ligne droite. J'adore le saké et faire la sieste."
+      },
+      "infiltre": {
+        "nom": "Sanji",
+        "info": "Je suis le cuisinier de mon équipage et je me bats uniquement avec les jambes. Je tombe amoureux de chaque femme que je croise. Mes sourcils ont une forme bizarre."
+      }
+    },
+    {
+      "id": "nami-robin",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Les deux femmes historiques de l'équipage au chapeau de paille",
+      "principal": {
+        "nom": "Nami",
+        "info": "Je suis la navigatrice de mon équipage et j'adore l'argent et les mandarines. Je contrôle la météo avec un bâton spécial. Je frappe mes camarades quand ils font des bêtises."
+      },
+      "infiltre": {
+        "nom": "Robin",
+        "info": "Je suis l'archéologue de mon équipage, la seule capable de lire des pierres anciennes. Je peux faire pousser des bras partout. J'ai survécu à la destruction de mon île natale."
+      }
+    },
+    {
+      "id": "usopp-chopper",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Deux membres peureux de l'équipage au chapeau de paille qui font souvent les idiots ensemble",
+      "principal": {
+        "nom": "Usopp",
+        "info": "Je suis le tireur d'élite de mon équipage et un grand menteur. J'ai un très long nez. Mes jambes tremblent avant chaque combat, mais je finis toujours par me battre."
+      },
+      "infiltre": {
+        "nom": "Chopper",
+        "info": "Je suis le médecin de mon équipage. J'ai mangé un fruit du démon qui me donne une forme humaine. J'adore la barbe à papa et je danse quand on me fait un compliment."
+      }
+    },
+    {
+      "id": "franky-brook",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Deux membres de l'équipage au chapeau de paille excentriques et un peu pervers",
+      "principal": {
+        "nom": "Franky",
+        "info": "Je suis le charpentier de mon équipage et j'ai transformé mon corps en machine. Je carbure au cola et je prends des poses en criant SUPER."
+      },
+      "infiltre": {
+        "nom": "Brook",
+        "info": "Je suis le musicien de mon équipage et je suis un squelette vivant. Je demande à voir la culotte de toutes les femmes que je rencontre. Mes blagues portent souvent sur le fait que je n'ai plus de peau."
+      }
+    },
+    {
+      "id": "yonko-barbe-blanche-kaido",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux Empereurs des mers colossaux à la tête des plus grandes flottes",
+      "principal": {
+        "nom": "Barbe Blanche",
+        "info": "Je suis l'homme le plus fort du monde, j'appelle mes hommes mes fils. Mon fruit du démon crée des séismes. Je suis mort debout pendant une grande guerre."
+      },
+      "infiltre": {
+        "nom": "Kaido",
+        "info": "Je suis la créature la plus forte du monde, impossible à tuer. Je me transforme en dragon géant et je règne sur un pays de samouraïs. J'essaie souvent de mourir quand je suis ivre."
+      }
+    },
+    {
+      "id": "shanks-barbe-noire",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux Empereurs des mers, anciens membres d'équipages légendaires",
+      "principal": {
+        "nom": "Shanks",
+        "info": "Je suis un Empereur des mers aux cheveux roux. J'ai perdu un bras pour sauver un enfant à qui j'ai confié mon chapeau. Je préfère la fête au combat."
+      },
+      "infiltre": {
+        "nom": "Barbe Noire",
+        "info": "Je suis un Empereur des mers qui possède deux fruits du démon. J'ai trahi mon équipage et tué un camarade pour obtenir mon premier pouvoir. J'adore la tarte aux cerises."
+      }
+    },
+    {
+      "id": "law-kid",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux capitaines de la Pire Génération, alliés de circonstance",
+      "principal": {
+        "nom": "Law",
+        "info": "Je suis un capitaine pirate et un chirurgien. Mon fruit du démon crée une salle d'opération où je découpe tout. Je déteste le pain et je porte un chapeau à taches."
+      },
+      "infiltre": {
+        "nom": "Kid",
+        "info": "Je suis un capitaine pirate au tempérament explosif. Mon fruit du démon me permet de contrôler le métal par magnétisme. Il me manque un bras et j'ai des cheveux rouges."
+      }
+    },
+    {
+      "id": "mihawk-shanks",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux rivaux légendaires, l'un meilleur épéiste du monde, l'autre Empereur",
+      "principal": {
+        "nom": "Mihawk",
+        "info": "Je suis le meilleur épéiste du monde. Je vis dans un château sinistre et je voyage sur une petite barque. Mes yeux ressemblent à ceux d'un faucon."
+      },
+      "infiltre": {
+        "nom": "Shanks (rival)",
+        "info": "J'étais le rival du meilleur épéiste du monde avant de perdre mon bras. Je suis devenu un Empereur des mers et je porte une cicatrice sur l'œil."
+      }
+    },
+    {
+      "id": "garp-sengoku",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Deux vieux héros de la Marine, amis de longue date",
+      "principal": {
+        "nom": "Garp",
+        "info": "Je suis un vice-amiral légendaire qui refuse toutes les promotions. Je frappe mes petits-enfants avec mon poing de l'amour et je m'endors en pleine conversation. Je mange des crackers en permanence."
+      },
+      "infiltre": {
+        "nom": "Sengoku",
+        "info": "Je suis l'ancien amiral en chef de la Marine. Je me transforme en grand bouddha doré. J'ai une chèvre comme animal de compagnie et j'adore les crackers au riz."
+      }
+    },
+    {
+      "id": "kizaru-fujitora",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux amiraux de la Marine aux pouvoirs qui viennent du ciel",
+      "principal": {
+        "nom": "Kizaru",
+        "info": "Je suis un amiral de la Marine qui peut se déplacer à la vitesse de la lumière. Je parle très lentement et je porte un costume jaune rayé."
+      },
+      "infiltre": {
+        "nom": "Fujitora",
+        "info": "Je suis un amiral de la Marine aveugle. Mon fruit du démon contrôle la gravité et peut faire tomber des météorites. Je joue souvent aux jeux de hasard."
+      }
+    },
+    {
+      "id": "roger-rayleigh",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Le capitaine et le second de l'équipage pirate le plus légendaire",
+      "principal": {
+        "nom": "Gol D. Roger",
+        "info": "Je suis le seul pirate à avoir atteint la dernière île. Mon exécution a lancé une grande ère de la piraterie. J'ai une grosse moustache."
+      },
+      "infiltre": {
+        "nom": "Rayleigh",
+        "info": "J'étais le bras droit du roi des pirates. Aujourd'hui je vis caché sur un archipel et je fais du revêtement de navires. J'ai appris le Haki au héros pendant deux ans."
+      }
+    },
+    {
+      "id": "bonclay-ivankov",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Deux Okama extravagants qui ont aidé le héros",
+      "principal": {
+        "nom": "Bon Clay",
+        "info": "Je suis un danseur de ballet qui peut copier le visage des autres grâce à mon fruit du démon. Je porte un manteau avec des cygnes et j'ai sacrifié ma liberté pour mes amis."
+      },
+      "infiltre": {
+        "nom": "Ivankov",
+        "info": "Je suis la reine d'un royaume où les hommes s'habillent en femmes. Mon fruit du démon me permet de manipuler les hormones. J'ai une tête énorme et je suis révolutionnaire."
+      }
+    },
+    {
+      "id": "coby-helmeppo",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Deux jeunes recrues de la Marine qui ont commencé tout en bas",
+      "principal": {
+        "nom": "Coby",
+        "info": "J'étais un garçon timide forcé de travailler pour une pirate. Le héros m'a inspiré à rejoindre la Marine. Je suis devenu un héros reconnu et j'ai les cheveux roses."
+      },
+      "infiltre": {
+        "nom": "Helmeppo",
+        "info": "J'étais le fils gâté d'un capitaine de la Marine cruel. J'ai commencé comme garçon de cuisine avant de devenir un vrai soldat. Je me bats avec deux couteaux recourbés."
+      }
+    },
+    {
+      "id": "lucci-kaku",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux agents secrets du Gouvernement mondial infiltrés dans un chantier naval",
+      "principal": {
+        "nom": "Rob Lucci",
+        "info": "Je suis l'agent le plus dangereux d'une unité secrète d'assassins. Je me transforme en léopard. Je parlais par le biais de mon pigeon pendant ma mission d'infiltration."
+      },
+      "infiltre": {
+        "nom": "Kaku",
+        "info": "Je suis un agent secret d'élite qui manie quatre sabres. Je me transforme en girafe, ce qui fait rire mes ennemis. J'avais un long nez carré dans ma couverture de charpentier."
+      }
+    },
+    {
+      "id": "orga-cp9-baroque",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux organisations secrètes d'agents aux noms de code",
+      "principal": {
+        "nom": "CP9",
+        "info": "Nous sommes une unité d'assassins secrète du Gouvernement mondial. Nous maîtrisons six techniques de combat surhumaines et avons infiltré une ville pendant des années."
+      },
+      "infiltre": {
+        "nom": "Baroque Works",
+        "info": "Nous sommes une organisation criminelle secrète où chaque agent a un nom de code en chiffres et en jours de la semaine. Notre patron voulait renverser un royaume désertique."
+      }
+    },
+    {
+      "id": "orga-mugiwara-roux",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Deux équipages pirates très soudés, liés par un chapeau",
+      "principal": {
+        "nom": "Équipage du Chapeau de paille",
+        "info": "Nous sommes un équipage de pirates aux personnalités complètement folles. Notre capitaine veut devenir le roi des pirates. Nous avons déclaré la guerre au monde entier pour sauver une amie."
+      },
+      "infiltre": {
+        "nom": "Équipage du Roux",
+        "info": "Nous sommes l'équipage d'un Empereur des mers. Nous faisons la fête en permanence et notre capitaine a sauvé un petit garçon en perdant son bras."
+      }
+    },
+    {
+      "id": "titres-shichibukai-yonko",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux titres de pirates très puissants dans le monde",
+      "principal": {
+        "nom": "Shichibukai",
+        "info": "Nous sommes sept pirates autorisés par le Gouvernement mondial. En échange d'une partie de notre butin, nous ne sommes plus pourchassés. Ce titre a été supprimé."
+      },
+      "infiltre": {
+        "nom": "Yonko",
+        "info": "Nous sommes quatre pirates qui dominons le Nouveau Monde. Chacun de nous a une flotte immense. Notre équilibre maintient la paix entre la Marine et la piraterie."
+      }
+    },
+    {
+      "id": "orga-gorosei-dragons",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux groupes au sommet du pouvoir du Gouvernement mondial",
+      "principal": {
+        "nom": "Gorosei",
+        "info": "Nous sommes cinq vieillards qui dirigeons le Gouvernement mondial dans l'ombre. Nous pouvons nous transformer en démons terrifiants."
+      },
+      "infiltre": {
+        "nom": "Dragons Célestes",
+        "info": "Nous sommes les descendants des fondateurs du monde. Nous portons des bulles sur la tête pour ne pas respirer le même air que les humains et nous possédons des esclaves."
+      }
+    },
+    {
+      "id": "lieux-marineford-impeldown",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux lieux appartenant au Gouvernement mondial, théâtres de grandes batailles",
+      "principal": {
+        "nom": "Marineford",
+        "info": "Je suis le quartier général de la Marine. Une grande guerre s'y est déroulée pour sauver un prisonnier destiné à être exécuté."
+      },
+      "infiltre": {
+        "nom": "Impel Down",
+        "info": "Je suis la plus grande prison sous-marine du monde, avec plusieurs niveaux de torture. Personne n'est censé s'échapper de moi, pourtant quelqu'un l'a fait deux fois."
+      }
+    },
+    {
+      "id": "lieux-skypiea-hommes-poissons",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Deux îles hors du commun, l'une au-dessus, l'autre sous la mer",
+      "principal": {
+        "nom": "Skypiea",
+        "info": "Je suis une île sur un nuage. Mes habitants ont des ailes dans le dos. Un faux dieu qui contrôlait la foudre m'a gouvernée."
+      },
+      "infiltre": {
+        "nom": "Île des Hommes-Poissons",
+        "info": "Je suis une île à dix mille mètres sous la mer, protégée par une bulle. Mes habitants sont mi-humains mi-poissons et une princesse géante y vit."
+      }
+    },
+    {
+      "id": "bateaux-merry-sunny",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Les deux navires de l'équipage au chapeau de paille",
+      "principal": {
+        "nom": "Vogue Merry",
+        "info": "Je suis une caravelle avec une tête de mouton. J'ai été offerte au héros par une jeune femme riche. J'ai pleuré lors de mes funérailles."
+      },
+      "infiltre": {
+        "nom": "Thousand Sunny",
+        "info": "Je suis un brick construit avec un bois légendaire. J'ai une tête de lion sur la proue et un canon dans la bouche. Je peux voler un court instant avec du cola."
+      }
+    },
+    {
+      "id": "haki-observation-armement",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux formes d'une même énergie spirituelle",
+      "principal": {
+        "nom": "Haki de l'observation",
+        "info": "Je permets de ressentir la présence des autres et de prévoir leurs mouvements. Les plus doués peuvent voir un peu dans le futur."
+      },
+      "infiltre": {
+        "nom": "Haki de l'armement",
+        "info": "Je permets de durcir son corps comme une armure invisible et noire. Je permets de toucher ceux qui ont un fruit Logia."
+      }
+    },
+    {
+      "id": "objets-onepiece-poneglyphe",
+      "anime": "One Piece",
+      "ton": "serieux",
+      "description": "Deux trésors liés à l'histoire secrète du monde",
+      "principal": {
+        "nom": "One Piece",
+        "info": "Je suis le trésor ultime caché sur la dernière île par le roi des pirates. Je pourrais bouleverser le monde entier. Personne ne sait ce que je suis vraiment."
+      },
+      "infiltre": {
+        "nom": "Poneglyphe",
+        "info": "Je suis un bloc de pierre indestructible gravé dans une langue ancienne. Le Gouvernement mondial interdit de me lire. Certains de mes semblables indiquent le chemin vers la dernière île."
+      }
+    },
+    {
+      "id": "objets-logpose-vivrecard",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Deux objets de navigation indispensables sur Grand Line",
+      "principal": {
+        "nom": "Log Pose",
+        "info": "Je suis un bracelet avec une boussole spéciale qui se calibre sur le champ magnétique des îles. Sans moi, impossible de naviguer sur la route dangereuse."
+      },
+      "infiltre": {
+        "nom": "Vivre Card",
+        "info": "Je suis un petit papier qui bouge vers la personne dont j'ai un fragment d'ongle. Je brûle quand sa vie est en danger."
+      }
+    },
+    {
+      "id": "bouffe-viande-onigiri",
+      "anime": "One Piece",
+      "ton": "fun",
+      "description": "Deux plats que les pirates affamés adorent",
+      "principal": {
+        "nom": "Gigot de viande",
+        "info": "Je suis un énorme morceau de viande sur un os. Le capitaine au chapeau de paille en mange des montagnes à chaque fête."
+      },
+      "infiltre": {
+        "nom": "Onigiri",
+        "info": "Je suis une boule de riz. Une petite fille en a fait pour un épéiste attaché à un poteau, et je n'étais pas très bon car plein de sucre."
+      }
+    },
+    {
+      "id": "kage-hokage-kazekage",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux titres de chef de village caché",
+      "principal": {
+        "nom": "Hokage",
+        "info": "Je suis le titre du chef du village caché de la feuille. Mon visage est sculpté dans la falaise qui domine le village. Le héros blond rêvait de devenir moi."
+      },
+      "infiltre": {
+        "nom": "Kazekage",
+        "info": "Je suis le titre du chef du village caché du sable. Un garçon porteur d'un démon à une queue est devenu moi très jeune."
+      }
+    },
+    {
+      "id": "kage-mizukage-raikage",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux titres de chef de village caché",
+      "principal": {
+        "nom": "Raikage",
+        "info": "Je suis le titre du chef du village caché des nuages. Mon porteur le plus récent est un colosse très musclé qui s'entoure d'électricité et casse des bureaux."
+      },
+      "infiltre": {
+        "nom": "Mizukage",
+        "info": "Je suis le titre du chef du village caché de la brume. Mon village était surnommé le village du brouillard sanglant à cause d'examens cruels."
+      }
+    },
+    {
+      "id": "kage-tsuchikage-raikage",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Deux chefs de villages cachés vieux et colériques",
+      "principal": {
+        "nom": "Tsuchikage",
+        "info": "Je suis le chef du village caché de la roche. Je suis petit et vieux, j'ai mal au dos et je peux voler et désintégrer la matière."
+      },
+      "infiltre": {
+        "nom": "Raikage (A)",
+        "info": "Je suis le chef du village caché des nuages. Je suis énorme et sanguin, et j'ai perdu un bras en essayant de frapper un ninja des ombres."
+      }
+    },
+    {
+      "id": "akatsuki-deidara-sasori",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Deux membres de l'Akatsuki qui débattent sans cesse de la vraie nature de l'art",
+      "principal": {
+        "nom": "Deidara",
+        "info": "Je suis un ninja déserteur qui fabrique des sculptures d'argile explosives. J'ai des bouches dans les mains. Pour moi, l'art est une explosion éphémère."
+      },
+      "infiltre": {
+        "nom": "Sasori",
+        "info": "Je suis un marionnettiste qui a transformé son propre corps en marionnette. Pour moi, l'art est ce qui dure éternellement. Je déteste attendre."
+      }
+    },
+    {
+      "id": "akatsuki-hidan-kakuzu",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Deux membres immortels de l'Akatsuki, formant le Duo Zombie",
+      "principal": {
+        "nom": "Hidan",
+        "info": "Je suis un ninja fanatique d'une religion sanglante et je suis immortel. Je jure en permanence. Je me fais enterrer vivant à la fin de mon combat."
+      },
+      "infiltre": {
+        "nom": "Kakuzu",
+        "info": "Je suis un ninja obsédé par l'argent et les primes. J'ai cinq cœurs volés à d'autres ninjas et un corps cousu avec des fils noirs."
+      }
+    },
+    {
+      "id": "akatsuki-pain-konan",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux orphelins de la pluie qui ont fondé et dirigé l'Akatsuki",
+      "principal": {
+        "nom": "Pain",
+        "info": "Je suis le chef apparent d'une organisation de criminels. Je contrôle six corps et je possède des yeux légendaires en forme de spirale. J'ai détruit le village caché de la feuille."
+      },
+      "infiltre": {
+        "nom": "Konan",
+        "info": "Je suis la seule femme d'une organisation de criminels. Je contrôle des feuilles de papier et je les plie en origami. Je porte une fleur dans les cheveux."
+      }
+    },
+    {
+      "id": "epeistes-kisame-zabuza",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux membres des Sept Épéistes de la Brume, armés d'épées gigantesques",
+      "principal": {
+        "nom": "Kisame",
+        "info": "Je suis un ninja déserteur qui ressemble à un requin. Mon épée couverte d'écailles dévore le chakra. Je fais équipe avec un ninja aux yeux rouges."
+      },
+      "infiltre": {
+        "nom": "Zabuza",
+        "info": "Je suis un ninja déserteur surnommé le démon du village caché de la brume. J'ai le bas du visage couvert de bandages et j'utilise une énorme épée de boucher."
+      }
+    },
+    {
+      "id": "orga-akatsuki-racine",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux organisations secrètes de ninjas qui agissent dans l'ombre",
+      "principal": {
+        "nom": "Akatsuki",
+        "info": "Nous sommes une organisation de ninjas déserteurs, vêtus de manteaux noirs à nuages rouges. Nous chassons les démons à queues."
+      },
+      "infiltre": {
+        "nom": "Racine",
+        "info": "Nous sommes une branche secrète d'une unité spéciale du village caché de la feuille. Nos membres sont entraînés à supprimer leurs émotions et portent un sceau sur la langue."
+      }
+    },
+    {
+      "id": "orga-sannin-equipe7",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Deux équipes de trois ninjas d'un même sensei, devenues légendaires",
+      "principal": {
+        "nom": "Les trois Sannin",
+        "info": "Nous sommes trois ninjas légendaires formés par le troisième chef du village : un ermite pervers, une médecin joueuse et un homme-serpent."
+      },
+      "infiltre": {
+        "nom": "Équipe 7",
+        "info": "Nous sommes trois jeunes ninjas formés par un sensei masqué : un garçon bruyant, un garçon ténébreux et une fille aux cheveux roses."
+      }
+    },
+    {
+      "id": "clans-uchiha-hyuga",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux clans prestigieux du village caché de la feuille, célèbres pour leurs yeux",
+      "principal": {
+        "nom": "Clan Uchiha",
+        "info": "Nous sommes un clan dont les yeux deviennent rouges et peuvent copier les techniques. Presque tous nos membres ont été massacrés en une nuit."
+      },
+      "infiltre": {
+        "nom": "Clan Hyuga",
+        "info": "Nous sommes un clan aux yeux blancs qui voient à travers tout. Nous sommes divisés en branche principale et branche secondaire marquée d'un sceau."
+      }
+    },
+    {
+      "id": "villages-konoha-suna",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux grands villages cachés, d'abord ennemis puis alliés",
+      "principal": {
+        "nom": "Konoha",
+        "info": "Je suis le village caché de la feuille, entouré de forêts. Les visages de mes chefs sont sculptés dans la montagne."
+      },
+      "infiltre": {
+        "nom": "Suna",
+        "info": "Je suis le village caché du sable, en plein désert. Je suis célèbre pour mes marionnettistes et j'ai attaqué un village allié pendant un examen."
+      }
+    },
+    {
+      "id": "tech-rasengan-chidori",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux techniques de rivaux qui s'entrechoquent dans la Vallée de la Fin",
+      "principal": {
+        "nom": "Rasengan",
+        "info": "Je suis une sphère de chakra qui tourne dans la paume de la main. J'ai été créée par un ancien chef du village et transmise par un ermite."
+      },
+      "infiltre": {
+        "nom": "Chidori",
+        "info": "Je suis une technique de foudre concentrée dans la main, qui fait un bruit de mille oiseaux. J'ai été créée par un ninja masqué."
+      }
+    },
+    {
+      "id": "tech-sharingan-byakugan",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux pupilles héréditaires de clans prestigieux",
+      "principal": {
+        "nom": "Sharingan",
+        "info": "Je suis un œil rouge avec des virgules noires. Je permets de copier les techniques et de lancer des illusions."
+      },
+      "infiltre": {
+        "nom": "Byakugan",
+        "info": "Je suis un œil blanc sans pupille. Je permets de voir à presque 360 degrés et de repérer les points de chakra dans le corps."
+      }
+    },
+    {
+      "id": "tech-hiraishin-kamui",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux techniques de téléportation instantanée",
+      "principal": {
+        "nom": "Hiraishin",
+        "info": "Je suis une technique de téléportation instantanée vers des sceaux tracés à l'avance, souvent sur des kunais à trois pointes. J'ai valu un surnom à un chef du village."
+      },
+      "infiltre": {
+        "nom": "Kamui",
+        "info": "Je suis une technique d'œil qui envoie les choses dans une autre dimension. Mon utilisateur peut aussi devenir intangible en s'y téléportant."
+      }
+    },
+    {
+      "id": "tech-sexy-meta-henge",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Deux techniques de transformation, une sérieuse et une idiote",
+      "principal": {
+        "nom": "Sexy Meta",
+        "info": "Je suis une technique inventée par un garçon farceur pour se transformer en jolie femme nue entourée de fumée. Je fais saigner du nez les vieux ninjas pervers."
+      },
+      "infiltre": {
+        "nom": "Henge",
+        "info": "Je suis une technique de base enseignée à l'académie. Je permets de prendre l'apparence de n'importe qui pour tromper l'ennemi."
+      }
+    },
+    {
+      "id": "tech-kunai-shuriken",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Deux armes de base de tout ninja",
+      "principal": {
+        "nom": "Kunai",
+        "info": "Je suis une dague en forme de pointe avec un anneau au bout du manche. Tout ninja me porte dans une pochette sur la cuisse."
+      },
+      "infiltre": {
+        "nom": "Shuriken",
+        "info": "Je suis une étoile métallique à lancer. Un garçon aux lunettes de soleil d'un clan de chiens est très doué pour me lancer."
+      }
+    },
+    {
+      "id": "hashirama-madara",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux fondateurs du village caché de la feuille, amis d'enfance devenus ennemis",
+      "principal": {
+        "nom": "Hashirama",
+        "info": "Je suis le fondateur et le premier chef de mon village. Je peux faire pousser des forêts entières et j'ai capturé presque tous les démons à queues."
+      },
+      "infiltre": {
+        "nom": "Madara",
+        "info": "Je suis le chef d'un clan légendaire qui a cofondé un village avant de le trahir. Je suis revenu d'entre les morts pour plonger le monde dans un rêve éternel."
+      }
+    },
+    {
+      "id": "hashirama-tobirama",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux frères, premier et deuxième chefs du village caché de la feuille",
+      "principal": {
+        "nom": "Hashirama (frère)",
+        "info": "Je suis le grand frère et le premier chef de mon village. Je suis plutôt jovial et je déprime quand on me critique."
+      },
+      "infiltre": {
+        "nom": "Tobirama",
+        "info": "Je suis le petit frère et le deuxième chef de mon village. Je suis sérieux et j'ai inventé des techniques interdites, dont une pour ramener les morts."
+      }
+    },
+    {
+      "id": "jiraiya-orochimaru",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux Sannin, anciens coéquipiers aux chemins opposés",
+      "principal": {
+        "nom": "Jiraiya",
+        "info": "Je suis un ermite des crapauds et un écrivain de romans pour adultes. J'espionne les femmes aux bains. J'ai formé deux héros de la prophétie."
+      },
+      "infiltre": {
+        "nom": "Orochimaru",
+        "info": "Je suis un ninja déserteur obsédé par l'immortalité. Je change de corps régulièrement et je suis lié aux serpents."
+      }
+    },
+    {
+      "id": "tsunade-shizune",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Une Sannin et son assistante, médecins inséparables",
+      "principal": {
+        "nom": "Tsunade",
+        "info": "Je suis une ninja médecin d'une force monstrueuse et la cinquième chef de mon village. Je suis nulle aux jeux d'argent et j'ai d'énormes dettes."
+      },
+      "infiltre": {
+        "nom": "Shizune",
+        "info": "Je suis l'assistante dévouée de la cinquième chef du village. Je cours partout pour éviter qu'elle parte jouer et je tiens un petit cochon dans mes bras."
+      }
+    },
+    {
+      "id": "kurama-shukaku",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Deux démons à queues scellés dans des garçons rejetés",
+      "principal": {
+        "nom": "Kurama",
+        "info": "Je suis le plus puissant des démons à queues, un renard géant à neuf queues. J'ai fini par devenir ami avec le garçon dans lequel j'étais scellé."
+      },
+      "infiltre": {
+        "nom": "Shukaku",
+        "info": "Je suis le démon à une queue, un tanuki en sable. Mon porteur ne pouvait pas dormir sous peine que je prenne le contrôle."
+      }
+    },
+    {
+      "id": "gaara-naruto",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux porteurs de démons à queues, rejetés enfants, devenus chefs de village",
+      "principal": {
+        "nom": "Gaara",
+        "info": "Je suis un ninja qui contrôle le sable. J'ai un tatouage d'amour sur le front. Seul et haï dans mon enfance, je suis devenu le chef de mon village."
+      },
+      "infiltre": {
+        "nom": "Naruto (enfant)",
+        "info": "Je suis un ninja turbulent avec des moustaches sur les joues. Rejeté par mon village, je fais des farces pour qu'on me remarque. Je rêve de devenir son chef."
+      }
+    },
+    {
+      "id": "orochimaru-kabuto",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Un maître et son disciple, scientifiques fous liés aux serpents",
+      "principal": {
+        "nom": "Orochimaru (maître)",
+        "info": "Je suis un ancien Sannin qui fait des expériences sur des humains. J'ai posé une marque maudite sur le cou d'un jeune prodige."
+      },
+      "infiltre": {
+        "nom": "Kabuto",
+        "info": "Je suis un espion médecin aux lunettes rondes. J'ai intégré les cellules de mon maître et j'ai ressuscité des ninjas morts pour une guerre."
+      }
+    },
+    {
+      "id": "gai-lee",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Un maître et son élève, fans de taijutsu, de la jeunesse et des combinaisons vertes",
+      "principal": {
+        "nom": "Gai",
+        "info": "Je suis un ninja qui ne se bat qu'à mains nues. Je porte une combinaison verte et je défie mon rival éternel à des concours ridicules. Je parle sans cesse de la fougue de la jeunesse."
+      },
+      "infiltre": {
+        "nom": "Rock Lee",
+        "info": "Je suis un ninja incapable d'utiliser les techniques ninja classiques, alors je compense par l'entraînement. J'ai une coupe au bol et des gros sourcils."
+      }
+    },
+    {
+      "id": "kakashi-iruka",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Deux senseis du héros blond",
+      "principal": {
+        "nom": "Kakashi (sensei)",
+        "info": "Je suis un sensei toujours en retard, avec des excuses absurdes. Je lis des livres pour adultes en public et on ne voit jamais le bas de mon visage."
+      },
+      "infiltre": {
+        "nom": "Iruka",
+        "info": "Je suis un professeur à l'académie ninja avec une cicatrice sur le nez. J'ai été le premier à reconnaître le héros et je lui paye souvent des ramens."
+      }
+    },
+    {
+      "id": "sakura-ino",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Deux rivales amoureuses du même garçon ténébreux",
+      "principal": {
+        "nom": "Sakura",
+        "info": "Je suis une ninja médecin aux cheveux roses, avec une force colossale. J'ai aimé un garçon ténébreux pendant des années."
+      },
+      "infiltre": {
+        "nom": "Ino",
+        "info": "Je suis une ninja blonde qui peut prendre le contrôle de l'esprit des autres. Mes parents tiennent un fleuriste et je suis la rivale de mon amie d'enfance."
+      }
+    },
+    {
+      "id": "hinata-neji",
+      "anime": "Naruto",
+      "ton": "serieux",
+      "description": "Deux cousins du clan Hyuga, l'un de la branche principale, l'autre secondaire",
+      "principal": {
+        "nom": "Hinata",
+        "info": "Je suis une ninja timide de la branche principale de mon clan. J'aime un garçon blond depuis l'enfance. Je bégaie quand je lui parle."
+      },
+      "infiltre": {
+        "nom": "Neji",
+        "info": "Je suis un prodige de la branche secondaire de mon clan, marqué d'un sceau sur le front. Je croyais au destin jusqu'à ce qu'on me batte."
+      }
+    },
+    {
+      "id": "kiba-akamaru",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Un ninja et son chien, partenaires inséparables",
+      "principal": {
+        "nom": "Kiba",
+        "info": "Je suis un ninja d'un clan qui se bat avec des chiens. J'ai des marques rouges sur les joues et un odorat surdéveloppé."
+      },
+      "infiltre": {
+        "nom": "Akamaru",
+        "info": "Je suis un chien blanc qui se transforme en clone de mon maître. J'étais tout petit dans sa veste avant de devenir énorme."
+      }
+    },
+    {
+      "id": "livres-icha-icha",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Deux romans écrits par le même ermite pervers",
+      "principal": {
+        "nom": "Icha Icha Paradise",
+        "info": "Je suis un roman pour adultes très populaire. Un sensei masqué me lit en permanence, même en plein combat."
+      },
+      "infiltre": {
+        "nom": "Le conte d'un ninja intrépide",
+        "info": "Je suis le premier roman d'un ermite. Personne ne m'a acheté, mais mon héros a inspiré le prénom d'un garçon blond."
+      }
+    },
+    {
+      "id": "bouffe-ramen-dango",
+      "anime": "Naruto",
+      "ton": "fun",
+      "description": "Deux plats populaires du village caché de la feuille",
+      "principal": {
+        "nom": "Ramen d'Ichiraku",
+        "info": "Je suis un bol de nouilles servi dans un petit restaurant du village. Le héros blond peut en manger dix bols d'affilée."
+      },
+      "infiltre": {
+        "nom": "Dango",
+        "info": "Je suis une brochette de boules de riz sucrées. Une ninja spécialiste des serpents m'adore et deux membres de l'Akatsuki ont fait une pause pour me manger."
+      }
+    }
+  ]
+}

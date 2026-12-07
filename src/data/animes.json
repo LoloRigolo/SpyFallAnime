@@ -1,0 +1,287 @@
+{
+  "animes": [
+    {
+      "id": "one-piece",
+      "nom": "One Piece",
+      "proche_groupe": "On est dans un monde où les pirates parcourent les mers à la recherche d'un trésor légendaire",
+      "personnages": [
+        {
+          "nom": "Monkey D. Luffy",
+          "proche_perso": "Je suis le capitaine de mon équipage, j'ai mangé un fruit du démon et je peux étirer mon corps"
+        },
+        {
+          "nom": "Roronoa Zoro",
+          "proche_perso": "Je suis le combattant de l'équipage, je manie trois sabres et je veux être le plus grand sabreur du monde"
+        },
+        {
+          "nom": "Nami",
+          "proche_perso": "Je suis la navigatrice de l'équipage, j'adore l'argent et je dresse des cartes des mers"
+        },
+        {
+          "nom": "Usopp",
+          "proche_perso": "Je suis le tireur d'élite, je raconte des histoires et j'invente des armes ingénieuses"
+        },
+        {
+          "nom": "Sanji",
+          "proche_perso": "Je suis le cuisinier de l'équipage, je ne me bats qu'avec mes jambes et je tombe amoureux de toutes les femmes"
+        },
+        {
+          "nom": "Joyboy",
+          "proche_perso": "Je suis une figure légendaire du Siècle Vide, lié au destin du trésor ultime, mentionné dans les Ponéglyphes et attendu par les habitants de l'île des hommes-poissons"
+        },
+        {
+          "nom": "Shanks",
+          "proche_perso": "Je suis un Yonko mystérieux, ancien rival du plus grand pirate du monde, j'ai donné mon chapeau de paille au futur roi des pirates"
+        }
+      ]
+    },
+    {
+      "id": "naruto",
+      "nom": "Naruto",
+      "proche_groupe": "On vit dans un monde de ninjas qui utilisent des techniques de chakra pour combattre",
+      "personnages": [
+        {
+          "nom": "Naruto Uzumaki",
+          "proche_perso": "Je suis un ninja qui rêve de devenir chef de mon village, je maîtrise le Kage Bunshin et j'ai un renard à neuf queues en moi"
+        },
+        {
+          "nom": "Sasuke Uchiha",
+          "proche_perso": "Je suis un membre du clan Uchiha, je possède le Sharingan et je veux venger ma famille"
+        },
+        {
+          "nom": "Sakura Haruno",
+          "proche_perso": "Je suis une ninja médicale avec une force surhumaine, coéquipière de Naruto et Sasuke"
+        },
+        {
+          "nom": "Kakashi Hatake",
+          "proche_perso": "Je suis le sensei de l'équipe 7, je porte un masque, j'ai copié plus de mille jutsu et je lis des romans"
+        },
+        {
+          "nom": "Rock Lee",
+          "proche_perso": "Je suis un ninja qui ne peut pas utiliser le chakra, je compense par des entraînements physiques extrêmes"
+        }
+      ]
+    },
+    {
+      "id": "attack-on-titan",
+      "nom": "Attack on Titan",
+      "proche_groupe": "On vit dans un monde où l'humanité est enfermée derrière des murs géants pour se protéger de créatures dévastatrices",
+      "personnages": [
+        {
+          "nom": "Eren Yeager",
+          "proche_perso": "Je suis soldat dans le bataillon d'élite, j'ai des pouvoirs spéciaux et je veux détruire tous mes ennemis"
+        },
+        {
+          "nom": "Mikasa Ackerman",
+          "proche_perso": "Je suis considérée comme le meilleur soldat de ma promotion, je protège mon ami depuis l'enfance"
+        },
+        {
+          "nom": "Armin Arlert",
+          "proche_perso": "Je suis le stratège de mon groupe d'amis, je compense ma faiblesse physique par mon intelligence"
+        },
+        {
+          "nom": "Levi Ackerman",
+          "proche_perso": "Je suis le soldat le plus puissant de l'humanité, je suis obsédé par la propreté"
+        },
+        {
+          "nom": "Hange Zoë",
+          "proche_perso": "Je suis une scientifique passionnée, je capture et étudie les titans pour mieux les comprendre"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball",
+      "nom": "Dragon Ball Z",
+      "proche_groupe": "On est dans un monde où des guerriers aux pouvoirs colossaux s'affrontent pour sauver ou conquérir l'univers",
+      "personnages": [
+        {
+          "nom": "Goku",
+          "proche_perso": "Je suis un guerrier Saiyan élevé sur Terre, j'adore me battre contre des adversaires forts et me transformer en Super Saiyan"
+        },
+        {
+          "nom": "Vegeta",
+          "proche_perso": "Je suis le prince des Saiyans, fier et orgueilleux, je m'entraîne constamment pour surpasser mon rival"
+        },
+        {
+          "nom": "Gohan",
+          "proche_perso": "Je suis le fils de Goku, mi-humain mi-Saiyan, j'étudie autant que je m'entraîne"
+        },
+        {
+          "nom": "Piccolo",
+          "proche_perso": "Je suis un Namekien qui est devenu le mentor et protecteur du fils de mon ancien ennemi"
+        },
+        {
+          "nom": "Bulma",
+          "proche_perso": "Je suis un génie de la technologie, j'ai inventé le radar qui détecte les sphères magiques et je suis amie avec le héros depuis l'enfance"
+        }
+      ]
+    },
+    {
+      "id": "demon-slayer",
+      "nom": "Demon Slayer",
+      "proche_groupe": "On est dans un Japon féodal où des chasseurs combattent des démons à la nuit tombée pour protéger les humains",
+      "personnages": [
+        {
+          "nom": "Tanjiro Kamado",
+          "proche_perso": "Je suis un chasseur de démons qui cherche un remède pour ma sœur transformée en démon, j'utilise la respiration de l'eau"
+        },
+        {
+          "nom": "Nezuko Kamado",
+          "proche_perso": "Je suis une démone qui a gardé son humanité et qui combat aux côtés de mon frère"
+        },
+        {
+          "nom": "Zenitsu Agatsuma",
+          "proche_perso": "Je suis un chasseur peureux qui déploie une technique de foudre incroyable uniquement quand je m'endors"
+        },
+        {
+          "nom": "Inosuke Hashibira",
+          "proche_perso": "Je suis un chasseur sauvage élevé par des sangliers, je porte un masque de tête de sanglier et je me bats avec deux lames dentelées"
+        },
+        {
+          "nom": "Rengoku Kyojuro",
+          "proche_perso": "Je suis un Pilier de la Flamme, toujours enthousiaste et déterminé à protéger les humains"
+        }
+      ]
+    },
+    {
+      "id": "my-hero-academia",
+      "nom": "My Hero Academia",
+      "proche_groupe": "On est dans un monde où 80% de la population a des super-pouvoirs appelés Alter, et des héros professionnels combattent les vilains",
+      "personnages": [
+        {
+          "nom": "Izuku Midoriya",
+          "proche_perso": "Je suis un élève héros né sans pouvoirs qui a hérité du pouvoir du plus grand héros du monde"
+        },
+        {
+          "nom": "Katsuki Bakugo",
+          "proche_perso": "Je suis un élève héros explosif littéralement, j'ai un fort caractère et je refuse d'être deuxième"
+        },
+        {
+          "nom": "All Might",
+          "proche_perso": "Je suis le symbole de la paix, le héros numéro 1 du monde, mais je cache une faiblesse secrète"
+        },
+        {
+          "nom": "Shoto Todoroki",
+          "proche_perso": "Je suis un élève héros qui contrôle le feu et la glace, avec une cicatrice sur le visage et un passé difficile"
+        },
+        {
+          "nom": "Ochaco Uraraka",
+          "proche_perso": "Je suis une élève héroïne qui peut annuler la gravité des objets que je touche"
+        }
+      ]
+    },
+    {
+      "id": "fullmetal-alchemist",
+      "nom": "Fullmetal Alchemist",
+      "proche_groupe": "On est dans un monde où l'alchimie est une science avancée, et deux frères cherchent la Pierre philosophale pour récupérer leurs corps perdus",
+      "personnages": [
+        {
+          "nom": "Edward Elric",
+          "proche_perso": "Je suis un alchimiste d'État, le plus jeune de l'histoire. J'ai perdu mon bras et ma jambe lors d'une transmutation ratée. Je suis très susceptible sur ma taille"
+        },
+        {
+          "nom": "Alphonse Elric",
+          "proche_perso": "Mon âme est emprisonnée dans une armure depuis qu'une transmutation a mal tourné. Je cherche à retrouver mon corps original"
+        },
+        {
+          "nom": "Roy Mustang",
+          "proche_perso": "Je suis le colonel de l'armée d'État, alchimiste de la flamme. J'ambitionne de devenir le Führer pour réformer le pays"
+        },
+        {
+          "nom": "Winry Rockbell",
+          "proche_perso": "Je suis une mécanicienne experte en membres artificiels mécaniques, amie d'enfance des frères Elric"
+        },
+        {
+          "nom": "Scar",
+          "proche_perso": "Je suis un guerrier Ishvalan qui traque et tue les alchimistes d'État pour venger mon peuple massacré"
+        }
+      ]
+    },
+    {
+      "id": "hunter-x-hunter",
+      "nom": "Hunter x Hunter",
+      "proche_groupe": "On est dans un monde où des Hunters d'élite partent à l'aventure, chassent des créatures rares et accomplissent des missions dangereuses",
+      "personnages": [
+        {
+          "nom": "Gon Freecss",
+          "proche_perso": "Je suis un garçon naïf mais déterminé, je veux devenir Hunter pour retrouver mon père que je n'ai jamais connu"
+        },
+        {
+          "nom": "Killua Zoldyck",
+          "proche_perso": "Je suis issu d'une famille d'assassins, je manipule l'électricité grâce au Nen et je suis le meilleur ami du héros"
+        },
+        {
+          "nom": "Kurapika",
+          "proche_perso": "Je suis le dernier survivant de mon clan décimé, je cherche à récupérer les yeux sacrés de mes semblables vendus au marché noir"
+        },
+        {
+          "nom": "Leorio Paradinight",
+          "proche_perso": "Je suis un aspirant médecin qui veut aider les pauvres gratuitement, je rejoins le groupe pour financer mes études"
+        },
+        {
+          "nom": "Hisoka",
+          "proche_perso": "Je suis un magicien mystérieux et imprévisible, j'adore les combats contre des adversaires forts et je joue avec mes proies"
+        }
+      ]
+    },
+    {
+      "id": "sword-art-online",
+      "nom": "Sword Art Online",
+      "proche_groupe": "On est coincés dans un jeu vidéo de réalité virtuelle où mourir dans le jeu signifie mourir pour de vrai",
+      "personnages": [
+        {
+          "nom": "Kirito",
+          "proche_perso": "Je suis un ancien bêta-testeur expert qui préfère jouer en solo, je manie deux épées à la fois"
+        },
+        {
+          "nom": "Asuna",
+          "proche_perso": "Je suis la sous-commandante d'une guilde d'élite, surnommée l'Eclair pour ma vitesse avec l'épée"
+        },
+        {
+          "nom": "Yui",
+          "proche_perso": "Je suis une IA de soutien émotionnel qui a développé des sentiments réels, considérée comme la fille du héros et de son alliée"
+        },
+        {
+          "nom": "Klein",
+          "proche_perso": "Je suis l'un des premiers amis du héros dans le jeu, chef d'une petite guilde de joueurs loyaux"
+        },
+        {
+          "nom": "Agil",
+          "proche_perso": "Je suis un marchand et combattant grand et imposant, pilier de soutien des joueurs coincés dans le jeu"
+        }
+      ]
+    },
+    {
+      "id": "tokyo-ghoul",
+      "nom": "Tokyo Ghoul",
+      "proche_groupe": "On est dans un Tokyo moderne où des créatures mi-humaines mi-monstres se nourrissent de chair humaine tout en essayant de vivre en société",
+      "personnages": [
+        {
+          "nom": "Ken Kaneki",
+          "proche_perso": "Je suis un étudiant ordinaire transformé en demi-créature après une greffe, je vis entre deux mondes sans appartenir à aucun"
+        },
+        {
+          "nom": "Touka Kirishima",
+          "proche_perso": "Je suis une serveuse dans un café qui cache ma véritable nature, je protège les miens avec férocité"
+        },
+        {
+          "nom": "Rize Kamishiro",
+          "proche_perso": "Je suis une prédatrice redoutable dont l'accident avec le héros a tout changé"
+        },
+        {
+          "nom": "Juuzou Suzuya",
+          "proche_perso": "Je suis un enquêteur imprévisible et enfantin dans le comportement, mais redoutable au combat"
+        },
+        {
+          "nom": "Yoshimura",
+          "proche_perso": "Je suis le propriétaire d'un café refuge, vieux sage qui essaie de maintenir une coexistence pacifique"
+        }
+      ]
+    }
+  ],
+  "imposter": {
+    "nom": "L'Imposteur",
+    "proche_perso": "Tu es l'imposteur ! Tu ne sais pas dans quel univers tu es. Écoute attentivement les indices des autres pour deviner le lieu, sans te faire repérer !",
+    "proche_groupe": null
+  }
+}
